@@ -1037,17 +1037,17 @@
     "2026-11-19": -1,
     "2026-12-12": 50
   },
-  "streak": 1,
+  "streak": 0,
   "streaks": {
     "10k Steps": 0,
     "Calories": 0,
     "Clean": 0,
     "Lift": 0,
-    "Meditate": 1,
-    "Screen Time": 1,
-    "Stretch": 1,
-    "Supplements": 1
+    "Meditate": 0,
+    "Screen Time": 0,
+    "Stretch": 0,
+    "Supplements": 0
   },
   "totalHabits": 8,
-  "updated": 1797208555
+  "updated": 1797315202
 }
